@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RideMatching.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+570030cdb45ef3a0f4eaa5ee9b22bd5d05208879")]
 [assembly: System.Reflection.AssemblyProductAttribute("RideMatching.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RideMatching.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

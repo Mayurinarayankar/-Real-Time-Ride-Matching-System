@@ -137,3 +137,4 @@ C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net8.0\re
 C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net8.0\RideMatching.API.pdb
 C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net8.0\RideMatching.API.genruntimeconfig.cache
 C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net8.0\ref\RideMatching.API.dll
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net8.0\RideMatching.API.sourcelink.json
