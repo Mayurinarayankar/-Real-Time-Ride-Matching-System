@@ -1,0 +1,8 @@
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\RIDE_PROJECT\RideMatching.API\obj\Debug\net9.0\RideMatching.API.MvcApplicationPartsAssemblyInfo.cache
